@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kalkulator Dafina</title>
+
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <div class="calculator">
+
+        <input type="text" id="display" disabled />
+
+        <!-- Tombol Kalkulator Ilmiah -->
+        <div class="scientific-buttons">
+            <button onclick="insert('(')">(</button>
+            <button onclick="insert(')')">)</button>
+            <button onclick="scientific('sin')">sin</button>
+            <button onclick="scientific('cos')">cos</button>
+            <button onclick="scientific('tan')">tan</button>
+            <button onclick="scientific('log')">log</button>
+            <button onclick="scientific('ln')">ln</button>
+            <button onclick="insert('p')">p</button>
+            <button onclick="insert('e')">e</button>
+            <button onclick="scientific('sqrt')">v</button>
+            <button onclick="scientific('square')">x²</button>
+            <button onclick="scientific('cube')">x³</button>
+            <button onclick="insert('^')">^</button>
+        </div>
+
+        <!-- Tombol Kalkulator Standar -->
+        <div class="buttons">
+            <button class="btn" onclick="clearDisplay()">C</button>
+            <button class="btn" onclick="deleteLast()">DEL</button>
+            <button class="btn" onclick="insert('%')">%</button>
+            <button class="btn operator" onclick="insert('/')">/</button>
+
+            <button class="btn" onclick="insert('7')">7</button>
+            <button class="btn" onclick="insert('8')">8</button>
+            <button class="btn" onclick="insert('9')">9</button>
+            <button class="btn operator" onclick="insert('*')">*</button>
+
+            <button class="btn" onclick="insert('4')">4</button>
+            <button class="btn" onclick="insert('5')">5</button>
+            <button class="btn" onclick="insert('6')">6</button>
+            <button class="btn operator" onclick="insert('-')">-</button>
+
+            <button class="btn" onclick="insert('1')">1</button>
+            <button class="btn" onclick="insert('2')">2</button>
+            <button class="btn" onclick="insert('3')">3</button>
+            <button class="btn operator" onclick="insert('+')">+</button>
+
+            <button class="btn zero" onclick="insert('0')">0</button>
+            <button class="btn" onclick="insert('.')">.</button>
+            <button class="btn equal" onclick="calculate()">=</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
